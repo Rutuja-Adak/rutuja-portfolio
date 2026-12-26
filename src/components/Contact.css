@@ -1,0 +1,298 @@
+
+/* =================================
+   CONTACT SECTION
+================================= */
+
+.contact-section {
+  background: #f5f3ed;
+  padding: 110px 8%;
+  border-top: 1px solid #deded5;
+}
+
+.contact-container {
+  max-width: 1250px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* =================================
+   CONTACT HEADING
+================================= */
+
+.contact-heading {
+  margin-bottom: 55px;
+  max-width: 100%;
+}
+
+.contact-heading .section-label {
+  display: block;
+  color: #a17d45;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.contact-heading h2 {
+  color: #202b25;
+  font-size: clamp(36px, 4.5vw, 62px);
+  line-height: 1.15;
+  letter-spacing: -2.5px;
+  font-weight: 800;
+  margin: 0 0 20px;
+}
+
+.contact-heading h2 span {
+  color: #075b43;
+}
+
+.contact-heading > p {
+  color: #68716a;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+/* =================================
+   CONTACT CONTENT PANEL
+================================= */
+
+.contact-grid {
+  display: block;
+  width: 100%;
+}
+
+.contact-info {
+  width: 100%;
+  max-width: 100%;
+  padding: 45px;
+  background: #e5ebe1;
+  border: 1px solid #d6dfd0;
+  border-radius: 18px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative background circle */
+
+.contact-info::after {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  right: -90px;
+  top: -110px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  pointer-events: none;
+}
+
+/* =================================
+   CONTACT INTRO
+================================= */
+
+.contact-info h3 {
+  color: #202b25;
+  font-size: 28px;
+  font-weight: 800;
+  margin: 0 0 12px;
+}
+
+.contact-info > p {
+  color: #68716a;
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 650px;
+  margin-bottom: 35px;
+}
+
+/* =================================
+   CONTACT LINKS GRID
+================================= */
+
+.contact-detail {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid #dce4d8;
+  border-radius: 12px;
+  color: #263d32;
+  text-decoration: none;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+.contact-info {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.contact-info h3,
+.contact-info > p,
+.contact-location {
+  grid-column: 1 / -1;
+}
+
+.contact-detail:hover {
+  background: #ffffff;
+  border-color: #91a47f;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(32, 59, 48, 0.07);
+}
+
+.contact-detail > span:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.contact-detail small {
+  display: block;
+  color: #858b84;
+  font-size: 11px;
+  margin-bottom: 6px;
+}
+
+.contact-icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e5ebe1;
+  color: #075b43;
+  border-radius: 10px;
+}
+
+/* =================================
+   SOCIAL SYMBOLS
+================================= */
+
+.github-symbol {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.linkedin-symbol {
+  font-size: 17px;
+  font-weight: 800;
+  color: #075b43;
+  letter-spacing: -1px;
+}
+
+/* =================================
+   LOCATION
+================================= */
+
+.contact-location {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 10px;
+  color: #68716a;
+  font-size: 13px;
+}
+
+/* =================================
+   RESPONSIVE - TABLET
+================================= */
+
+@media (max-width: 900px) {
+  .contact-section {
+    padding: 85px 6%;
+  }
+
+  .contact-info {
+    padding: 32px;
+    grid-template-columns: 1fr;
+  }
+
+  .contact-info h3,
+  .contact-info > p,
+  .contact-location {
+    grid-column: 1;
+  }
+
+  .contact-detail {
+    width: 100%;
+  }
+}
+
+/* =================================
+   RESPONSIVE - MOBILE
+================================= */
+
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 70px 6%;
+  }
+
+  .contact-heading {
+    margin-bottom: 35px;
+  }
+
+  .contact-heading h2 {
+    font-size: 36px;
+    letter-spacing: -1.5px;
+  }
+
+  .contact-heading > p {
+    font-size: 13px;
+  }
+
+  .contact-info {
+    padding: 24px 18px;
+    border-radius: 13px;
+    gap: 13px;
+  }
+
+  .contact-info h3 {
+    font-size: 23px;
+  }
+
+  .contact-info > p {
+    font-size: 13px;
+    margin-bottom: 15px;
+  }
+
+  .contact-detail {
+    padding: 15px 12px;
+    gap: 12px;
+    font-size: 12px;
+  }
+
+  .contact-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .contact-location {
+    font-size: 12px;
+  }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 380px) {
+  .contact-heading h2 {
+    font-size: 31px;
+  }
+
+  .contact-info {
+    padding: 20px 14px;
+  }
+
+  .contact-detail {
+    font-size: 11px;
+  }
+}

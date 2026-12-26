@@ -1,0 +1,152 @@
+
+.skills-section {
+  background: #eeece4;
+  padding: 100px 8%;
+  border-top: 1px solid #deded5;
+}
+
+.skills-container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+/* Heading */
+
+.skills-heading {
+  max-width: 100%;
+  width: 100%;
+  margin-bottom: 55px;
+}
+
+.skills-heading h2 {
+  color: #202b25;
+  font-size: clamp(36px, 4.5vw, 65px);
+  font-weight: 800;
+  letter-spacing: -3px;
+  line-height: 1.12;
+  margin-bottom: 20px;
+  white-space: nowrap;
+}
+
+.skills-heading h2 span {
+  color: #075b43;
+}
+
+.skills-heading > p {
+  color: #68716a;
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 500px;
+}
+
+/* Skill grid */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+/* Cards */
+
+.skill-card {
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid #deded5;
+  border-radius: 14px;
+  transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  border-color: #91a47f;
+  box-shadow: 0 12px 30px rgba(32, 59, 48, 0.06);
+}
+
+/* Card top */
+
+.skill-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.skill-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  color: #075b43;
+  background: #dce4d9;
+  border-radius: 12px;
+}
+
+.skill-number {
+  color: #a17d45;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* Card content */
+
+.skill-card h3 {
+  color: #202b25;
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.skill-description {
+  color: #68716a;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+/* Technology tags */
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tag {
+  padding: 8px 13px;
+  background: #e5eade;
+  color: #075b43;
+  border: 1px solid #d8e0d3;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Responsive */
+
+@media (max-width: 750px) {
+  .skills-section {
+    padding: 80px 6%;
+  }
+ .skills-heading h2 {
+    white-space: normal;
+    font-size: clamp(34px, 6vw, 45px);
+  }
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .skills-section {
+    padding: 70px 7%;
+  }
+
+  .skills-heading h2 {
+    letter-spacing: -2px;
+  }
+
+  .skill-card {
+    padding: 23px;
+  }
+}

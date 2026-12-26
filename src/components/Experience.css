@@ -1,0 +1,171 @@
+
+.experience-education {
+  background: #f5f3ed;
+  padding: 100px 8%;
+  border-top: 1px solid #deded5;
+}
+
+.ee-container {
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.ee-heading {
+  margin-bottom: 55px;
+}
+
+.ee-heading .section-label {
+  color: #a17d45;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.ee-heading h2 {
+  color: #202b25;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.2;
+  margin: 18px 0;
+  font-weight: 700;
+}
+
+.ee-heading h2 span {
+  color: #075b43;
+}
+
+.ee-heading p {
+  color: #68716a;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 550px;
+}
+
+.ee-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.ee-column-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+  color: #075b43;
+}
+
+.ee-column-heading h3 {
+  color: #202b25;
+  font-size: 22px;
+  margin: 0;
+}
+
+.ee-card {
+  background: #fff;
+  border: 1px solid #deded5;
+  border-radius: 10px;
+  padding: 27px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.ee-card:hover {
+  transform: translateY(-4px);
+  border-color: #91a47f;
+  box-shadow: 0 10px 25px rgba(32, 43, 37, 0.06);
+}
+
+.ee-year {
+  display: inline-block;
+  color: #075b43;
+  background: #edf2eb;
+  padding: 7px 11px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.ee-card h4 {
+  color: #202b25;
+  font-size: 18px;
+  margin: 20px 0 9px;
+  line-height: 1.5;
+}
+
+.ee-institute {
+  color: #53645a;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.ee-detail {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #858b84;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.ee-score {
+  display: inline-block;
+  color: #53645a;
+  font-size: 13px;
+  background: #f5f3ed;
+  padding: 9px 13px;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+.ee-score strong {
+  color: #075b43;
+}
+
+.ee-description {
+  color: #68716a;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 20px 0;
+}
+
+.ee-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 20px;
+}
+
+.ee-skills span {
+  background: #f5f3ed;
+  border: 1px solid #deded5;
+  color: #075b43;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .experience-education {
+    padding: 75px 6%;
+  }
+
+  .ee-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ee-card {
+    padding: 21px;
+  }
+
+  .ee-card h4 {
+    font-size: 16px;
+  }
+}

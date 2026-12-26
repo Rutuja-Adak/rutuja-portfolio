@@ -1,0 +1,165 @@
+
+.about {
+  max-width: 1250px;
+  margin: auto;
+  padding: 90px 8%;
+  border-top: 1px solid #deded5;
+  background: #f5f3ed;
+}
+
+/* Heading */
+
+.about-heading {
+  margin-bottom: 50px;
+}
+
+.section-label {
+  display: inline-block;
+  color: #a17d45;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.about-heading h2 {
+  color: #202b25;
+  font-size: clamp(42px, 5vw, 65px);
+  font-weight: 800;
+  letter-spacing: -3px;
+  line-height: 1.12;
+}
+
+.about-heading h2 span {
+  color: #075b43;
+}
+
+/* Content layout */
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 75px;
+  align-items: center;
+}
+
+.about-intro {
+  max-width: 570px;
+}
+
+.about-intro p {
+  color: #68716a;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+.about-intro .about-lead {
+  color: #263d32;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+/* Project link */
+
+.about-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 10px;
+  color: #075b43;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid #075b43;
+  padding-bottom: 7px;
+  transition: gap 0.3s ease;
+}
+
+.about-link:hover {
+  gap: 15px;
+}
+
+/* Highlight cards */
+
+.about-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.about-highlight-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid #deded5;
+  border-radius: 12px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.about-highlight-card:hover {
+  transform: translateX(5px);
+  border-color: #075b43;
+}
+
+.highlight-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  color: #075b43;
+  background: #dce4d9;
+  border-radius: 10px;
+}
+
+.about-highlight-card h3 {
+  color: #202b25;
+  font-size: 15px;
+  margin-bottom: 7px;
+}
+
+.about-highlight-card p {
+  color: #68716a;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+  .about {
+    padding: 80px 6%;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about {
+    padding: 70px 7%;
+  }
+
+  .about-heading {
+    margin-bottom: 35px;
+  }
+
+  .about-heading h2 {
+    letter-spacing: -2px;
+  }
+
+  .about-intro .about-lead {
+    font-size: 18px;
+  }
+
+  .about-highlight-card {
+    padding: 18px;
+  }
+}
