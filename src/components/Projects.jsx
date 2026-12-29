@@ -24,6 +24,26 @@ function Projects() {
     {
       number: "02",
       category: "AI / GENERATIVE AI",
+      title: "RepoSage",
+      subtitle: "AI-Powered Python Codebase Intelligence Platform",
+      description:
+        "An intelligent codebase analysis platform that helps developers understand complex Python repositories using AI and code analysis. It provides RAG-powered code assistance, code exploration, dependency visualization, change impact analysis, architecture insights, module analysis, and advanced code search.",
+      technologies: [
+        "React.js",
+        "Python",
+        "FastAPI",
+        "Supabase",
+        "Groq LLM",
+        "RAG",
+        "AST Parsing",
+        "Sentence Transformers",
+      ],
+      demo: "",
+      github: "",
+    },
+    {
+      number: "03",
+      category: "AI / GENERATIVE AI",
       title: "SkyJet",
       subtitle: "RAG-Powered Airline Customer Support Chatbot",
       description:
@@ -37,10 +57,10 @@ function Projects() {
         "LLMs",
       ],
       demo: "",
-     github: "https://github.com/Rutuja-Adak/-Airline-RAG-Chatbot.git",
+      github: "https://github.com/Rutuja-Adak/-Airline-RAG-Chatbot.git",
     },
     {
-      number: "03",
+      number: "04",
       category: "AI / DATA ANALYSIS",
       title: "Risk Analyzer Tool",
       subtitle: "Research Paper Analysis & Risk Assessment",
@@ -58,7 +78,7 @@ function Projects() {
       github: "https://github.com/Rutuja-Adak/InterviewPrepBot.git",
     },
     {
-      number: "04",
+      number: "05",
       category: "WEB DEVELOPMENT",
       title: "InterviewPrepBot",
       subtitle: "Interview Preparation Application",
@@ -78,7 +98,6 @@ function Projects() {
   return (
     <section className="projects-section" id="projects">
       <div className="projects-container">
-
         <div className="projects-heading">
           <span className="section-label">03 — SELECTED WORK</span>
 
@@ -95,7 +114,6 @@ function Projects() {
         <div className="projects-grid">
           {projects.map((project) => (
             <article className="project-card" key={project.number}>
-
               <div className="project-top">
                 <span className="project-number">
                   {project.number}
@@ -147,11 +165,9 @@ function Projects() {
                   )}
                 </div>
               </div>
-
             </article>
           ))}
         </div>
-
       </div>
     </section>
   );
