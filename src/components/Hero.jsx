@@ -38,7 +38,7 @@ function Hero() {
             </a>
 
             <a
-              href="/resume.pdf"
+              href="/RutujaAdak-Resume.pdf"
               className="hero-btn secondary-btn"
               target="_blank"
               rel="noopener noreferrer"
