@@ -38,8 +38,8 @@ function Projects() {
         "AST Parsing",
         "Sentence Transformers",
       ],
-      demo: "",
-      github: "",
+      demo: "https://reposage-frontend-rho.vercel.app",
+      github: "https://github.com/Rutuja-Adak/RepoSage.git",
     },
     {
       number: "03",
@@ -75,7 +75,7 @@ function Projects() {
         "Document Processing",
       ],
       demo: "",
-      github: "https://github.com/Rutuja-Adak/InterviewPrepBot.git",
+      github: "",
     },
     {
       number: "05",
@@ -150,7 +150,7 @@ function Projects() {
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      Live Demo <span>↗</span>
+                      View Project <span>↗</span>
                     </a>
                   )}
 

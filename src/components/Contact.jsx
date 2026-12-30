@@ -50,7 +50,7 @@ function Contact() {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/rutuja-adak"
+              href="https://www.linkedin.com/in/rutuja-adak-4145082aa?utm_source=share_via&utm_content=profile&utm_medium=member_android"
               target="_blank"
               rel="noopener noreferrer"
               className="contact-detail"
